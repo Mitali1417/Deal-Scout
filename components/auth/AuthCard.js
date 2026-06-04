@@ -28,7 +28,7 @@ export default function AuthCard({ redirectTo = "/dashboard" }) {
       <GoogleSignInButton
         redirectTo={redirectTo}
         onError={setError}
-        className="w-full h-11 border-border bg-foreground text-background hover:bg-foreground/90 hover:text-background"
+        className="w-full h-11"
       />
 
       {/* <div className="relative">

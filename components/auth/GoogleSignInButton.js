@@ -66,7 +66,7 @@ export default function GoogleSignInButton({
       variant={variant}
       size={size}
       disabled={loading}
-      className={cn("gap-3 font-medium", className)}
+      className={cn("gap-3 font-medium bg-foreground dark:bg-white text-background dark:text-black hover:bg-foreground/90 hover:dark:bg-white/90 hover:text-background", className)}
     >
       {loading ? (
         <Loader2 className="h-5 w-5 animate-spin text-muted-foreground" aria-hidden />
